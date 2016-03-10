@@ -11,7 +11,7 @@ I am not a QML, or C++ expert (I usually live in the managed code world!) so the
 
 Having said all that I hope you find it useful and if you can offer any assistance please feel free to fork me and submit a pull request!
 
-_Special mention should go out to the creators of the KeePass2 application and also [the creator of Beru](http://rschroll.github.io/beru/) as this port couldn't have happened without there code being available for me to study_
+**_Special mention should go out to [the creators of the KeePass2 application](http://keepass.info/) and also [the creator of Beru](http://rschroll.github.io/beru/) as this port couldn't have happened without there code being available for me to study_**
 
 # FAQ
 
