@@ -11,3 +11,26 @@ I am not a QML, or C++ expert (I usually live in the managed code world!) so the
 
 Having said all that I hope you find it useful and if you can offer any assistance please feel free to fork me and submit a pull request!
 
+# FAQ
+
+**Q: Can I create a new KDBX database**
+A: It is not currently possible to create a new database but this feature is in the roadmap
+
+**Q: Can I add a new entry or update an existing one**
+A: It is not currently possible to edit a database but this feature is in the roadmap
+
+**Q: How do I open a database**
+A: Due to the restricted rules under which applications on Ubuntu Touch run, they cannot read or write files outside of there on sandboxed area (see: apparmour). So the only way to open a database is to use the import feature of the application
+
+**Q: What authentication methods does KeePiT support**
+A: KeePiT supports password only and password/pass key authentication
+
+**Q: Can KeePiT read gzip compressed databases**
+A: It is not currently possible to read gzip compressed databases using KeePiT but this feature is in the roadmap
+
+**Q: How do I get the password from KeePiT to my external application**
+A: You must open the entry in KeePiT click the green button to show the password, select it with a double tap and use the copy command
+
+**Q: What devices are supported**
+A: KeePiT has been developed using a bq Aquaris E5 device, it may work on others
+
