@@ -13,7 +13,7 @@ Having said all that I hope you find it useful and if you can offer any assistan
 
 # FAQ
 
-**Q: Can I create a new KDBX database**
+**Q: Can I create a new KDBX database**  
 A: It is not currently possible to create a new database but this feature is in the roadmap
 
 **Q: Can I add a new entry or update an existing one**
