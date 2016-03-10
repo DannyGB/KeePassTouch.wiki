@@ -22,7 +22,7 @@ A: It is not currently possible to create a new database but this feature is in 
 A: It is not currently possible to edit a database but this feature is in the roadmap
 
 **Q: How do I open a database**  
-A: Due to the restricted rules under which applications on Ubuntu Touch run, they cannot read or write files outside of there on sandboxed area (see: apparmour). So the only way to open a database is to use the import feature of the application
+A: Due to the restricted rules under which applications on Ubuntu Touch run, they cannot read or write files outside of their own sandboxed area (see: apparmour). So the only way to open a database is to use the import feature of the application
 
 **Q: What authentication methods does KeePiT support**  
 A: KeePiT supports password only and password/pass key authentication
