@@ -1,4 +1,4 @@
-# KeePiT [Click here for help](Help)
+# KeePiT
 
 KeePiT is a port of KeePass line of applications onto the Ubuntu Touch platform using QML and C++ technologies.
 
