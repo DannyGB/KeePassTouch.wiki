@@ -31,7 +31,7 @@ A: KeePiT supports password only and password/pass key authentication
 A: It is not currently possible to read gzip compressed databases using KeePiT but this feature is in the roadmap
 
 **Q: How do I get the password from KeePiT to my external application**  
-A: You must open the entry in KeePiT click the green button to show the password, select it with a double tap and use the copy command
+A: You must open the entry in KeePiT and use the "Copy" button in the page header alternatively you can click the green button to show the password, select it with a double tap and use the copy command
 
 **Q: What devices are supported**  
 A: KeePiT has been developed using a bq Aquaris E5 device, it may work on others
