@@ -1,6 +1,8 @@
 Acknowledgements:
 
-* Lee Thomason (www.grinninglizard.com) for tinyxml2
-* The guys over at https://www.cryptopp.com/ for Crypto++
-* The creators of the KeePass2 application (http://keepass.info/)
-* The creator of Beru (http://rschroll.github.io/beru/)
+* Lee Thomason for tinyxml2 (http://www.grinninglizard.com)
+* The creators of Crypto++ (https://www.cryptopp.com/)
+* The creators of KeePass2 (http://keepass.info/)
+* The creators of Beru (http://rschroll.github.io/beru/)
+* The creators of zlib (http://www.zlib.net/)
+* Gao Dasheng
