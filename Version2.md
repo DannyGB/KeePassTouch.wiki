@@ -7,5 +7,5 @@ Version 2 is the next step in the product where I can focus on implementing feat
 * Add decompression of gzipped files
 * Fix various page navigation bugs
 * Cleanup of the C++ code
-* Add writing of databases (so we can add new and update passwords, useful!)
+* <strike>Add writing of databases (so we can add new and update passwords, useful!)</strike> (Moved to v3)
 
