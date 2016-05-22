@@ -1,4 +1,4 @@
-Acknowledgements:
+Acknowledgements (I am building Keepit on the shoulders of these giants):
 
 * Lee Thomason for tinyxml2 (http://www.grinninglizard.com)
 * The creators of Crypto++ (https://www.cryptopp.com/)
