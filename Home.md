@@ -25,7 +25,7 @@ A: It is not currently possible to edit a database but this feature is in the ro
 A: Due to the restricted rules under which applications on Ubuntu Touch run, they cannot read or write files outside of their own sandboxed area (see: apparmour). So the only way to open a database is to use the import feature of the application
 
 **Q: What authentication methods does KeePiT support**  
-A: KeePiT supports password only and password/pass key authentication
+A: KeePiT supports password only and password/pass key authentication (currently only keys created by KeePass are supported)
 
 **Q: Can KeePiT read gzip compressed databases**  
 A: It is not currently possible to read gzip compressed databases using KeePiT but this feature is in the roadmap
