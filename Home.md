@@ -1,5 +1,7 @@
 # KeePiT
 
+I'M AFRAID MY UBUNTU PHONE WAS DROPPED DOWN SOME STAIRS BY MY YOUNG SON AND IT IS VERY BROKEN. SO DEVELOPMENT SOMEWHAT ON HOLD AS I DON'T SEEN TO BE ABLE TO FIND A REPLACEMENT
+
 KeePiT is a port of KeePass line of applications onto the Ubuntu Touch platform using QML and C++ technologies.
 
 It is currently a personal project that fixes a problem specific to me, namely to open an existing KeePass KDBX file that is encrypted using both a password and key file and display limited information from the database on screen for use. As such it is missing a lot of features available in the original application and also the many other ports that currently exist.
