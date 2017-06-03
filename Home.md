@@ -6,9 +6,9 @@
 
 **On a more general note** - I currently have no way to test future changes in KeePit due to the loss of my one and only ubuntu device (see below), this pretty much rules out any future updates.
 
-If you are aware of a way I could get my hands on a device or if you have a device you would like to donate to KeePit this would allow me the opportunity to grow the product and I would gratefully receive it. Please get in touch if you think you can help.
+I would however like to continue development of KeePit so if you are aware of a way I could get my hands on a device or if you have a device you would like to donate to KeePit this would allow me the opportunity to grow the product and I would gratefully receive it. Please get in touch if you think you can help.
 
-In the meantime I hope that KeePit as it is works for you and of course if you wish to continue development outside of KeePit you can fork the github repo and make your own way.
+In the meantime I hope that KeePit as it is works for you and of course if you wish to continue development of a KeePass compatible application outside of KeePit you can fork the github repo and make your own way.
 
 ***
 
