@@ -1,8 +1,14 @@
 # KeePiT
 
-3RD JUNE 2017 - I have uploaded the latest version (2.0) of KeePit to the OpenStore for those that have requested it.
+**3RD JUNE 2017** - I have uploaded the latest version (2.0) of KeePit to the OpenStore for those that have requested it.
 
 [OpenStore](https://open.uappexplorer.com/app/keepit.dannygb)
+
+**On a more general note** - I currently have no way to test future changes in KeePit due to the loss of my one and only ubuntu device (see below), this pretty much rules out any future updates.
+
+If you are aware of a way I could get my hands on a device or if you have a device you would like to donate to KeePit this would allow me the opportunity to grow the product and I would gratefully receive it. Please get in touch if you think you can help.
+
+In the meantime I hope that KeePit as it is works for you and of course if you wish to continue development outside of KeePit you can fork the github repo and make your own way.
 
 ***
 
