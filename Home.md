@@ -1,6 +1,6 @@
 # KeePiT
 
-3RD JUNE 2017 - I HAVE UPLOADED THE LATEST VERSION OF KEEPIT TO THE OPENSTORE FOR THOSE THAT HAVE REQUESTED IT.
+3RD JUNE 2017 - I have uploaded the latest version (2.0) of KeePit to the OpenStore for those that have requested it.
 
 [OpenStore](https://open.uappexplorer.com/app/keepit.dannygb)
 
