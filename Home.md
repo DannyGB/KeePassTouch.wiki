@@ -1,4 +1,6 @@
-# KeePiT
+# KeePit
+
+**7TH APRIL 2018** - Thanks to the good folks over at [UBPorts](https://ubports.com/) development of KeePit is now back in motion. To begin with I'll be getting back up to speed with the current state of the Touch ecosystem, re-configuring my development environment to get builds working again (looking forward to using clickable as it appears a useful development & deployment tool) and merging in some outstanding pull requests.
 
 **3RD JUNE 2017** - I have uploaded the latest version (2.0) of KeePit to the OpenStore for those that have requested it.
 
