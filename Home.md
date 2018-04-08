@@ -29,7 +29,10 @@ A: It is not currently possible to edit a database but this feature is in the ro
 A: Due to the restricted rules under which applications on Ubuntu Touch run, they cannot read or write files outside of their own sandboxed area (see: apparmour). So the only way to open a database is to use the import feature of the application
 
 **Q: What authentication methods does KeePit support**  
-A: KeePit supports password only and password/pass key authentication (currently only keys created by KeePass are supported)
+A: KeePit supports password only and password/pass key authentication
+
+**Q: What key files are supported**  
+A: From version 1 XML based key files are supported. From version 2.1 (release date TBC) XML and binary key files are supported
 
 **Q: Can KeePit read gzip compressed databases**  
 A: Yes, from version 2 onwards
@@ -39,7 +42,4 @@ A: You must open the entry in KeePit and use the "Copy" button in the page heade
 
 **Q: What devices are supported**  
 A: KeePit has been developed using a bq Aquaris E5 device, it may work on others
-
-**Q: What key files are supported**  
-A: From version 1 XML based key files are supported. From version 2.1 (release date TBC) XML and binary key files are supported
 
