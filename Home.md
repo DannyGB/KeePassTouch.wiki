@@ -40,6 +40,6 @@ A: You must open the entry in KeePit and use the "Copy" button in the page heade
 **Q: What devices are supported**  
 A: KeePit has been developed using a bq Aquaris E5 device, it may work on others
 
-**Q: What key files are supported**
+**Q: What key files are supported**  
 A: From version 1 XML based key files are supported. From version 2.1 (release date TBC) XML and binary key files are supported
 
