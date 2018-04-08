@@ -2,7 +2,7 @@
 
 **7TH APRIL 2018** - Thanks to the good folks over at [UBPorts](https://ubports.com/) development of KeePit is now back in motion. To begin with I'll be getting back up to speed with the current state of the Touch ecosystem, re-configuring my development environment to get builds working again (looking forward to using clickable as it appears a useful development & deployment tool) and merging in some outstanding pull requests.
 
-[OpenStore](https://open.uappexplorer.com/app/keepit.dannygb)
+KeePit is available on the [OpenStore](https://open.uappexplorer.com/app/keepit.dannygb)
 
 KeePiT is a port of KeePass line of applications onto the Ubuntu Touch platform using QML and C++ technologies.
 
