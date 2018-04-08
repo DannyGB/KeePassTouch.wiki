@@ -4,7 +4,7 @@
 
 KeePit is available on the [OpenStore](https://open.uappexplorer.com/app/keepit.dannygb)
 
-KeePiT is a port of KeePass line of applications onto the Ubuntu Touch platform using QML and C++ technologies.
+KeePit is a port of KeePass line of applications onto the Ubuntu Touch platform using QML and C++ technologies.
 
 It is currently a personal project that fixes a problem specific to me, namely to open an existing KeePass KDBX file that is encrypted using both a password and key file and display limited information from the database on screen for use. As such it is missing a lot of features available in the original application and also the many other ports that currently exist.
 
@@ -28,17 +28,17 @@ A: It is not currently possible to edit a database but this feature is in the ro
 **Q: How do I open a database**  
 A: Due to the restricted rules under which applications on Ubuntu Touch run, they cannot read or write files outside of their own sandboxed area (see: apparmour). So the only way to open a database is to use the import feature of the application
 
-**Q: What authentication methods does KeePiT support**  
-A: KeePiT supports password only and password/pass key authentication (currently only keys created by KeePass are supported)
+**Q: What authentication methods does KeePit support**  
+A: KeePit supports password only and password/pass key authentication (currently only keys created by KeePass are supported)
 
-**Q: Can KeePiT read gzip compressed databases**  
+**Q: Can KeePit read gzip compressed databases**  
 A: Yes, from version 2 onwards
 
-**Q: How do I get the password from KeePiT to my external application**  
-A: You must open the entry in KeePiT and use the "Copy" button in the page header alternatively you can click the green button to show the password, select it with a double tap and use the copy command
+**Q: How do I get the password from KeePit to my external application**  
+A: You must open the entry in KeePit and use the "Copy" button in the page header alternatively you can click the green button to show the password, select it with a double tap and use the copy command
 
 **Q: What devices are supported**  
-A: KeePiT has been developed using a bq Aquaris E5 device, it may work on others
+A: KeePit has been developed using a bq Aquaris E5 device, it may work on others
 
 **Q: What key files are supported**
 A: From version 1 XML based key files are supported. From version 2.1 (release date TBC) XML and binary key files are supported
