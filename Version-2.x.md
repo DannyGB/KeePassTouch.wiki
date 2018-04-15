@@ -6,5 +6,8 @@ Version 2 is the next step in the product where I can focus on implementing feat
 
 * Add decompression of gzipped files
 * Cleanup of the C++ code
-* Add binary key file support
-* Various UI changes
+* Use of binary files as database keys #20
+* Import database UI unclear #22
+* Database text very small om Meizu PRO5 #23
+* Password box shows password by default #24
+* Use a combo box for key selection when opening the database #25
